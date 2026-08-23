@@ -1,0 +1,10 @@
+{
+  "description": "Streamline tailoring operations with a comprehensive ERP system for fashion shops, managing orders, measurements, billing, and production workflows efficiently.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
